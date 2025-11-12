@@ -19,6 +19,7 @@ public class MyBot extends TelegramLongPollingBot{
                     } catch (TelegramApiException e) {
                         throw new RuntimeException(e);
                     }
+
                 }
                  if (text.equals("Menu")){
                     try {
